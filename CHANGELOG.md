@@ -2,6 +2,12 @@
 
 All notable changes to Pibe Theme will be documented in this file.
 
+## [2.1.2]
+
+### Changed
+- Made a New Icon for Extension
+- Change the Link for Repository for [Pibe Theme](https://github.com/PSKINGxd/Pibe-Theme-vscode)
+
 ## [2.1.1] - 2026-12-05
 
 ### Fixed
