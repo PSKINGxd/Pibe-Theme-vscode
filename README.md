@@ -6,7 +6,7 @@ Pibe Theme brings a balanced dark editor appearance with carefully selected synt
 
 ## Preview
 
-![Preview](./image/preview.png)
+![Preview](./preview.png)
 
 ## Features
 
