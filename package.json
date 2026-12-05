@@ -1,12 +1,16 @@
 
 {
-    "name": "pibe-theme",
-    "displayName": "Pibe Theme",
+    "name": "islands-dark-theme",
+    "displayName": "Island Dark Theme",
     "description": "JetBrains Islands Dark inspired for VS Code color theme.",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "publisher": "pskingxd",
     "engines": {
         "vscode": "^1.80.0"
+    },
+    "repository": {
+        "type" : "git",
+        "url": "https://github.com/PSKINGxd/Island-Dark-Theme-vscode"
     },
     "categories": [
         "Themes"
@@ -14,10 +18,10 @@
     "contributes": {
     "themes": [
         {
-            "id": "pibe-test",
-            "label": "Pibe Theme TEST",
+            "id": "islands-dark-theme",
+            "label": "Island Dark Theme",
             "uiTheme": "vs-dark",
-            "path": "./themes/Pibe-Theme-color-theme.json"
+            "path": "./themes/island-dark-color-theme.json"
         }
     ]
     }
