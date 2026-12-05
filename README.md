@@ -6,11 +6,17 @@ Pibe Theme brings a balanced dark editor appearance with carefully selected synt
 
 ## Preview
 
-![Preview](./images/preview.png)
+![Preview](/images/preview.png)
 
 ### Python Example
 
-![python](./images/python_example.png)
+![python_example_1](/images/python_example.png)
+
+![python_example_2](/images/python_example_2.png)
+
+### C++ Example
+
+![C++_Preview](/images/c++_example.png)
 
 ## Features
 
