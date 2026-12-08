@@ -3,7 +3,7 @@
     "name": "pibe-theme",
     "displayName": "Pibe Theme",
     "description": "JetBrains Islands Dark inspired for VS Code color theme.",
-    "version": "2.1.1",
+    "version": "2.2.0",
     "publisher": "pskingxd",
     "icon" : "images/icon.png",
     "engines": {
