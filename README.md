@@ -91,4 +91,4 @@ See [CHANGELOG.md](CHANGELOG.md) for the complete release history.
 
 ## Version
 
-2.1.1
+2.2.0
