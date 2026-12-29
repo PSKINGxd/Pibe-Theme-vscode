@@ -88,7 +88,3 @@ See [CHANGELOG.md](CHANGELOG.md) for the complete release history.
 ## Tester
 
 [**PSKINGxd**](https://github.com/PSKINGxd)
-
-## Version
-
-2.2.0

@@ -3,7 +3,7 @@
     "displayName": "Pibe Theme",
     "icon" : "images/icon.png",
     "description": "JetBrains Islands-inspired dark and light themes for Visual Studio Code.",
-    "version": "2.2.1",
+    "version": "2.2.2",
     "publisher": "pskingxd",
     "engines": {
         "vscode": "^1.80.0"

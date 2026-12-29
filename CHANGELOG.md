@@ -2,6 +2,11 @@
 
 All notable changes to Pibe Theme will be documented in this file.
 
+## [2.2.2]
+
+### Changed
+- Fixed a Bug
+
 ## [2.2.1]
 
 ### New
