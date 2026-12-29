@@ -1,11 +1,10 @@
-
 {
     "name": "pibe-theme",
     "displayName": "Pibe Theme",
-    "description": "JetBrains Islands Dark inspired for VS Code color theme.",
-    "version": "2.2.0",
-    "publisher": "pskingxd",
     "icon" : "images/icon.png",
+    "description": "JetBrains Islands-inspired dark and light themes for Visual Studio Code.",
+    "version": "2.2.1",
+    "publisher": "pskingxd",
     "engines": {
         "vscode": "^1.80.0"
     },
@@ -17,13 +16,17 @@
         "Themes"
     ],
     "contributes": {
-    "themes": [
-        {
-            "id": "pibe-theme",
-            "label": "Pibe Theme",
-            "uiTheme": "vs-dark",
-            "path": "./themes/island-dark-color-theme.json"
-        }
-    ]
+        "themes": [
+            {
+                "label": "Pibe Theme \u2014 Islands Dark",
+                "uiTheme": "vs-dark",
+                "path": "./themes/pibe-islands-dark-color-theme.json"
+            },
+            {
+                "label": "Pibe Theme \u2014 Islands Light",
+                "uiTheme": "vs",
+                "path": "./themes/pibe-islands-light-color-theme.json"
+            }
+        ]
     }
 }

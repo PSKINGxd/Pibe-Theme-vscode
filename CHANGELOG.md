@@ -2,6 +2,11 @@
 
 All notable changes to Pibe Theme will be documented in this file.
 
+## [2.2.1]
+
+### New
+- Added light mode support
+
 ## [2.2.0]
 
 ### New
